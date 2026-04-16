@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Removedor de Espaços | Ferramenta Online</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Removedor de Espaços</h1>
+<p>Ferramenta rápida para remover todos os espaços do seu texto</p>
+
+</header>
+
+<main class="container">
+
+<div class="text-area">
+
+<label>Texto original</label>
+
+<textarea id="entrada" placeholder="Cole aqui o texto com espaços..."></textarea>
+
+<div class="counter">
+Caracteres: <span id="countEntrada">0</span>
+</div>
+
+</div>
+
+<div class="actions">
+
+<button id="btnConverter">Converter →</button>
+<button id="btnLimpar" class="secondary">Limpar</button>
+
+</div>
+
+<div class="text-area">
+
+<label>Texto convertido</label>
+
+<textarea id="saida" placeholder="Texto sem espaços aparecerá aqui..." readonly></textarea>
+
+<div class="counter">
+Caracteres: <span id="countSaida">0</span>
+</div>
+
+<button id="btnCopiar" class="copy">Copiar resultado</button>
+
+</div>
+
+</main>
+
+<footer>
+
+<p>Ferramenta gratuita • Removedor de Espaços</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
